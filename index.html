@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khairunnisa Febrianty (Nisa) | Portofolio Pribadi</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-sky-50/40 text-slate-800 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-300 antialiased selection:bg-sky-400 selection:text-white">
+
+    <!-- Navbar -->
+    <header class="fixed w-full top-0 z-50 bg-white/80 dark:bg-slate-950/80 backdrop-blur-md border-b border-sky-100 dark:border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <a href="#" class="text-xl font-extrabold tracking-tight text-slate-900 dark:text-white flex items-center gap-2.5">
+                    <span class="w-8 h-8 rounded-xl bg-sky-500 text-white flex items-center justify-center font-bold shadow-sm">N</span>
+                    <span>Nisa<span class="text-sky-500">.id</span></span>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex space-x-8 text-sm font-medium">
+                    <a href="#tentang" class="text-slate-600 hover:text-sky-600 dark:text-slate-300 dark:hover:text-sky-400 transition">Tentang</a>
+                    <a href="#pengalaman" class="text-slate-600 hover:text-sky-600 dark:text-slate-300 dark:hover:text-sky-400 transition">Pengalaman</a>
+                    <a href="#keahlian" class="text-slate-600 hover:text-sky-600 dark:text-slate-300 dark:hover:text-sky-400 transition">Keahlian</a>
+                    <a href="#proyek" class="text-slate-600 hover:text-sky-600 dark:text-slate-300 dark:hover:text-sky-400 transition">Karya</a>
+                    <a href="#kontak" class="text-slate-600 hover:text-sky-600 dark:text-slate-300 dark:hover:text-sky-400 transition">Kontak</a>
+                </nav>
+
+                <!-- Theme Toggle & Mobile Menu Button -->
+                <div class="flex items-center gap-3">
+                    <button id="theme-toggle" aria-label="Ganti Tema" class="p-2 rounded-xl bg-sky-50 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-sky-100 dark:hover:bg-slate-700 transition">
+                        <i data-lucide="moon" class="w-5 h-5 hidden dark:block"></i>
+                        <i data-lucide="sun" class="w-5 h-5 block dark:hidden"></i>
+                    </button>
+                    <a href="#kontak" class="hidden sm:inline-flex items-center justify-center px-4 py-2 text-sm font-semibold text-white bg-sky-500 hover:bg-sky-600 rounded-xl shadow-sm transition">
+                        Hubungi Saya
+                    </a>
+                    <button id="mobile-menu-btn" class="md:hidden p-2 rounded-xl text-slate-600 dark:text-slate-300 hover:bg-sky-50 dark:hover:bg-slate-800">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-slate-900 border-b border-sky-100 dark:border-slate-800 px-4 pt-2 pb-4 space-y-2">
+            <a href="#tentang" class="block px-3 py-2 rounded-lg text-base font-medium hover:bg-sky-50 dark:hover:bg-slate-800">Tentang</a>
+            <a href="#pengalaman" class="block px-3 py-2 rounded-lg text-base font-medium hover:bg-sky-50 dark:hover:bg-slate-800">Pengalaman</a>
+            <a href="#keahlian" class="block px-3 py-2 rounded-lg text-base font-medium hover:bg-sky-50 dark:hover:bg-slate-800">Keahlian</a>
+            <a href="#proyek" class="block px-3 py-2 rounded-lg text-base font-medium hover:bg-sky-50 dark:hover:bg-slate-800">Karya</a>
+            <a href="#kontak" class="block px-3 py-2 rounded-lg text-base font-medium text-sky-600 dark:text-sky-400">Kontak</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="tentang" class="pt-32 pb-20 md:pt-40 md:pb-28 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-7 space-y-6">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-100/80 dark:bg-sky-950/60 border border-sky-200 dark:border-sky-800/60 text-sky-700 dark:text-sky-300 text-xs font-semibold">
+                    <span class="w-2 h-2 rounded-full bg-sky-500 animate-ping"></span>
+                    Mahasiswi Sistem Informasi • Universitas Komputama
+                </div>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight">
+                    Khairunnisa <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-500 to-blue-500">Febrianty</span>
+                </h1>
+                <p class="text-lg text-slate-600 dark:text-slate-400 max-w-2xl leading-relaxed">
+                    Halo, saya <strong>Khairunnisa Febrianty</strong> seorang mahasiswi semester 3 prodi Sistem Informasi Universitas Komputama. Senang belajar hal baru, terbiasa bekerja dengan target, dan menggabungkan pemahaman teknologi dengan pengalaman lapangan.
+                </p>
+                <div class="flex flex-wrap gap-4 pt-2">
+                    <a href="#proyek" class="px-6 py-3.5 rounded-xl bg-sky-500 hover:bg-sky-600 text-white font-semibold shadow-lg shadow-sky-500/20 transition flex items-center gap-2">
+                        Lihat Karya & Lomba <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                    <a href="#pengalaman" class="px-6 py-3.5 rounded-xl bg-white dark:bg-slate-900 border border-sky-200 dark:border-slate-700 hover:border-sky-400 dark:hover:border-sky-500 font-semibold transition">
+                        Perjalanan Karir
+                    </a>
+                </div>
+                <!-- Quick Stats -->
+                <div class="pt-6 grid grid-cols-3 gap-4 border-t border-sky-100 dark:border-slate-800 max-w-md">
+                    <div>
+                        <p class="text-2xl font-extrabold text-slate-900 dark:text-white">Smt 3</p>
+                        <p class="text-xs text-slate-500 dark:text-slate-400">Sistem Informasi</p>
+                    </div>
+                    <div>
+                        <p class="text-2xl font-extrabold text-slate-900 dark:text-white">3+</p>
+                        <p class="text-xs text-slate-500 dark:text-slate-400">Pengalaman Kerja</p>
+                    </div>
+                    <div>
+                        <p class="text-2xl font-extrabold text-slate-900 dark:text-white">100%</p>
+                        <p class="text-xs text-slate-500 dark:text-slate-400">Semangat Belajar</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Profile Visual -->
+            <div class="lg:col-span-5 flex justify-center">
+                <div class="relative w-72 h-72 sm:w-80 sm:h-80 flex items-center justify-center">
+                    <div class="absolute inset-0 bg-gradient-to-tr from-sky-400 to-blue-300 rounded-3xl -rotate-6 opacity-25 dark:opacity-35 blur-lg"></div>
+                    <div class="relative w-full h-full rounded-3xl border-4 border-white dark:border-slate-800 shadow-2xl bg-gradient-to-br from-sky-100 via-white to-blue-100 dark:from-slate-800 dark:via-slate-900 dark:to-sky-950 flex flex-col items-center justify-center p-6 text-center">
+                        <div class="w-28 h-28 rounded-full bg-sky-500/15 dark:bg-sky-400/15 border-2 border-sky-400/40 flex items-center justify-center text-sky-600 dark:text-sky-300 mb-4 shadow-inner">
+                            <i data-lucide="user-round" class="w-16 h-16 stroke-[1.75]"></i>
+                        </div>
+                        <p class="text-lg font-extrabold text-slate-900 dark:text-white tracking-tight">Khairunnisa Febrianty</p>
+                        <p class="text-xs font-semibold text-sky-600 dark:text-sky-400 mt-1">Sistem Informasi • Smt 3</p>
+                    </div>
+                    <!-- Floating Badge -->
+                    <div class="absolute -bottom-4 -right-4 bg-white dark:bg-slate-900 p-4 rounded-2xl shadow-xl border border-sky-100 dark:border-slate-800 flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-sky-100 dark:bg-sky-900/50 text-sky-600 dark:text-sky-400 flex items-center justify-center">
+                            <i data-lucide="graduation-cap" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-slate-500 dark:text-slate-400">Panggilan</p>
+                            <p class="text-sm font-bold text-slate-900 dark:text-white">Nisa</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="pengalaman" class="py-20 bg-white dark:bg-slate-900/50 border-y border-sky-100 dark:border-slate-800/80">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-14">
+                <span class="text-xs font-bold uppercase tracking-widest text-sky-600 dark:text-sky-400">Rekam Jejak</span>
+                <h2 class="text-3xl font-bold text-slate-900 dark:text-white mt-2">Perjalanan Karir</h2>
+            </div>
+
+            <div class="space-y-8 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-sky-100 dark:before:bg-slate-800">
+                <!-- Item 1: Operator SPBU 2026 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-white dark:border-slate-950 bg-sky-500 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2">
+                        <i data-lucide="fuel" class="w-4 h-4"></i>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-6 rounded-2xl bg-sky-50/50 dark:bg-slate-900 border border-sky-100 dark:border-slate-800 shadow-sm">
+                        <div class="flex items-center justify-between mb-1">
+                            <span class="text-xs font-bold text-sky-600 dark:text-sky-400">2026</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white">Operator SPBU</h3>
+                        <p class="text-xs font-medium text-slate-500 dark:text-slate-400 mb-3">Pelayanan & Operasional Lapangan</p>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">Melayani pengisian bahan bakar pelanggan dengan ramah dan cekatan, menjaga ketelitian transaksi harian serta menerapkan standar keselamatan kerja.</p>
+                    </div>
+                </div>
+
+                <!-- Item 2: Kurir Freelance 2025 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-white dark:border-slate-950 bg-blue-500 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2">
+                        <i data-lucide="package-check" class="w-4 h-4"></i>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-6 rounded-2xl bg-sky-50/50 dark:bg-slate-900 border border-sky-100 dark:border-slate-800 shadow-sm">
+                        <div class="flex items-center justify-between mb-1">
+                            <span class="text-xs font-bold text-sky-600 dark:text-sky-400">2025</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white">Kurir Freelance</h3>
+                        <p class="text-xs font-medium text-slate-500 dark:text-slate-400 mb-3">Logistik & Pengiriman Paket</p>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">Mengatur rute pengiriman secara efisien agar paket sampai tepat waktu, berkomunikasi aktif dengan penerima, serta bertanggung jawab atas keamanan barang dan pembayaran COD.</p>
+                    </div>
+                </div>
+
+                <!-- Item 3: Olshop 2019-2020 -->
+                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+                    <div class="flex items-center justify-center w-10 h-10 rounded-full border-4 border-white dark:border-slate-950 bg-indigo-400 dark:bg-slate-700 text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2">
+                        <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+                    </div>
+                    <div class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-6 rounded-2xl bg-sky-50/50 dark:bg-slate-900 border border-sky-100 dark:border-slate-800 shadow-sm">
+                        <div class="flex items-center justify-between mb-1">
+                            <span class="text-xs font-bold text-sky-600 dark:text-sky-400">2019 — 2020 (1 Tahun)</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white">Pengelola Online Shop (Olshop)</h3>
+                        <p class="text-xs font-medium text-slate-500 dark:text-slate-400 mb-3">Digital Marketing & Admin Penjualan</p>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">Mengelola katalog produk di media sosial, melayani tanya jawab pembeli secara responsif, merekap pesanan harian, dan mengatur pengemasan barang.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="keahlian" class="py-20 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+            <span class="text-xs font-bold uppercase tracking-widest text-sky-600 dark:text-sky-400">Kompetensi</span>
+            <h2 class="text-3xl font-bold text-slate-900 dark:text-white mt-2">Keahlian Utama</h2>
+            <p class="mt-3 text-slate-600 dark:text-slate-400">Perpaduan antara dasar ilmu Sistem Informasi yang dipelajari di kampus dan keterampilan praktis dari pengalaman kerja.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Skill Card 1 -->
+            <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-sky-100 dark:border-slate-800 hover:border-sky-400/60 transition shadow-sm">
+                <div class="w-12 h-12 rounded-xl bg-sky-100/70 dark:bg-sky-950 text-sky-600 dark:text-sky-400 flex items-center justify-center mb-5">
+                    <i data-lucide="laptop" class="w-6 h-6"></i>
+                </div>
+                <h3 class="text-lg font-bold mb-2">Sistem Informasi & IT Dasar</h3>
+                <p class="text-sm text-slate-600 dark:text-slate-400 mb-4">Pemahaman dasar pemrograman web, pengolahan data, serta aplikasi perkantoran.</p>
+                <div class="flex flex-wrap gap-2">
+                    <span class="px-2.5 py-1 text-xs font-medium rounded-lg bg-sky-50 text-sky-700 dark:bg-slate-800 dark:text-slate-300">HTML & CSS</span>
+                    <span class="px-2.5 py-1 text-xs font-medium rounded-lg bg-sky-50 text-sky-700 dark:bg-slate-800 dark:text-slate-300">Basis Data Dasar</span>
+                    <span class="px-2.5 py-1 text-xs font-medium rounded-lg bg-sky-50 text-sky-700 dark:bg-slate-800 dark:text-slate-300">Microsoft Office</span>
+                    <span class="px-2.5 py-1 text-xs font-medium rounded-lg bg-sky-50 text-sky-700 dark:bg-slate-800 dark:text-slate-300">Analisis Sistem</span>
+                </div>
+            </div>
+
+            <!-- Skill Card 2 -->
+            <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-sky-100 dark:border-slate-800 hover:border-sky-400/60 transition shadow-sm">
+                <div class="w-12 h-12 rounded-xl bg-blue-100/70 dark:bg-blue-950 text-blue-600 dark:text-blue-400 flex items-center justify-center mb-5">
+                    <i data-lucide="users" class="w-6 h-6"></i>
+                </div>
+                <h3 class="text-lg font-bold mb-2">Komunikasi & Pelayanan</h3>
+                <p class="text-sm text-slate-600 dark:text-slate-400 mb-4">Terlatih menghadapi berbagai karakter pelanggan baik secara online maupun tatap muka.</p>
+                <div class="flex flex-wrap gap-2">
+                    <span class="px-2.5 py-1 text-xs font-medium rounded-lg bg-sky-50 text-sky-700 dark:bg-slate-800 dark:text-slate-300">Customer Service</span>
+                    <span class="px-2.5 py-1 text-xs font-medium rounded-lg bg-sky-50 text-sky-700 dark:bg-slate-800 dark:text-slate-300">Negosiasi</span>
+                    <span class="px-2.5 py-1 text-xs font-medium rounded-lg bg-sky-50 text-sky-700 dark:bg-slate-800 dark:text-slate-300">Social Media Admin</span>
+                    <span class="px-2.5 py-1 text-xs font-medium rounded-lg bg-sky-50 text-sky-700 dark:bg-slate-800 dark:text-slate-300">Kerja Tim</span>
+                </div>
+            </div>
+
+            <!-- Skill Card 3 -->
+            <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-sky-100 dark:border-slate-800 hover:border-sky-400/60 transition shadow-sm">
+                <div class="w-12 h-12 rounded-xl bg-indigo-100/70 dark:bg-indigo-950 text-indigo-600 dark:text-indigo-400 flex items-center justify-center mb-5">
+                    <i data-lucide="clock" class="w-6 h-6"></i>
+                </div>
+                <h3 class="text-lg font-bold mb-2">Manajemen Waktu & Ketelitian</h3>
+                <p class="text-sm text-slate-600 dark:text-slate-400 mb-4">Terbiasa mengatur jadwal antara kuliah dan pekerjaan lapangan dengan disiplin tinggi.</p>
+                <div class="flex flex-wrap gap-2">
+                    <span class="px-2.5 py-1 text-xs font-medium rounded-lg bg-sky-50 text-sky-700 dark:bg-slate-800 dark:text-slate-300">Time Management</span>
+                    <span class="px-2.5 py-1 text-xs font-medium rounded-lg bg-sky-50 text-sky-700 dark:bg-slate-800 dark:text-slate-300">Rekap Transaksi</span>
+                    <span class="px-2.5 py-1 text-xs font-medium rounded-lg bg-sky-50 text-sky-700 dark:bg-slate-800 dark:text-slate-300">Problem Solving</span>
+                    <span class="px-2.5 py-1 text-xs font-medium rounded-lg bg-sky-50 text-sky-700 dark:bg-slate-800 dark:text-slate-300">Adaptif</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="proyek" class="py-20 bg-white dark:bg-slate-900/50 border-t border-sky-100 dark:border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-sky-600 dark:text-sky-400">Portofolio</span>
+                    <h2 class="text-3xl font-bold text-slate-900 dark:text-white mt-2">Karya & Perlombaan 2026</h2>
+                </div>
+                <!-- Filter Buttons -->
+                <div class="flex flex-wrap gap-2" id="filter-container">
+                    <button data-filter="all" class="filter-btn active px-4 py-2 rounded-xl text-sm font-medium bg-sky-500 text-white transition">Semua</button>
+                    <button data-filter="bisnis" class="filter-btn px-4 py-2 rounded-xl text-sm font-medium bg-sky-50 text-slate-700 dark:bg-slate-800 dark:text-slate-300 hover:border-sky-400 transition">Bisnis</button>
+                    <button data-filter="lomba" class="filter-btn px-4 py-2 rounded-xl text-sm font-medium bg-sky-50 text-slate-700 dark:bg-slate-800 dark:text-slate-300 hover:border-sky-400 transition">Perlombaan & Sastra</button>
+                </div>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="projects-grid">
+                <!-- Item 1: Bisnis Maggot BSF -->
+                <article data-category="bisnis" class="project-card group rounded-2xl bg-sky-50/40 dark:bg-slate-900 border border-sky-100 dark:border-slate-800 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="relative overflow-hidden aspect-video bg-sky-100 dark:bg-slate-800">
+                            <img src="https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?auto=format&fit=crop&w=800&q=80" 
+                                 onerror="this.src='https://placehold.co/800x450/38bdf8/ffffff?text=Bisnis+Maggot+BSF'"
+                                 alt="Bisnis Maggot BSF" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <span class="absolute top-3 left-3 px-3 py-1 rounded-lg text-xs font-semibold bg-slate-900/75 text-white backdrop-blur-sm">Bisnis • 2026</span>
+                        </div>
+                        <div class="p-6 pb-4">
+                            <h3 class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-sky-600 dark:group-hover:text-sky-400 transition">Bisnis Maggot BSF</h3>
+                            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 line-clamp-3">Inisiatif budidaya larva Black Soldier Fly (BSF) sebagai solusi biokonversi sampah organik sekaligus peluang usaha pakan ternak bernilai ekonomi tinggi.</p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-4 border-t border-sky-100 dark:border-slate-800 flex items-center justify-between">
+                        <div class="flex gap-2 text-xs font-medium text-slate-500">
+                            <span>Agribisnis</span> • <span>Eco-Green</span>
+                        </div>
+                        <button onclick="openProjectModal('Bisnis Maggot BSF (2026)', 'Pengembangan usaha budidaya Maggot Black Soldier Fly (BSF) yang berfokus pada pengelolaan limbah organik ramah lingkungan serta penyediaan pakan alternatif berprotein tinggi untuk perikanan dan peternakan.', 'Kewirausahaan, Pengelolaan Limbah Organik, Manajemen Usaha')" class="text-sm font-semibold text-sky-600 dark:text-sky-400 hover:underline flex items-center gap-1">
+                            Detail <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Item 2: Pidato Competition -->
+                <article data-category="lomba" class="project-card group rounded-2xl bg-sky-50/40 dark:bg-slate-900 border border-sky-100 dark:border-slate-800 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="relative overflow-hidden aspect-video bg-sky-100 dark:bg-slate-800">
+                            <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=800&q=80" 
+                                 onerror="this.src='https://placehold.co/800x450/60a5fa/ffffff?text=Pidato+Competition'"
+                                 alt="Pidato Competition Pemuda Internasional" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <span class="absolute top-3 left-3 px-3 py-1 rounded-lg text-xs font-semibold bg-slate-900/75 text-white backdrop-blur-sm">Kompetisi • 2026</span>
+                        </div>
+                        <div class="p-6 pb-4">
+                            <h3 class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-sky-600 dark:group-hover:text-sky-400 transition">Pidato Competition</h3>
+                            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 line-clamp-3">Berpartisipasi aktif dalam kompetisi pidato yang diselenggarakan oleh Pemuda Internasional, melatih keberanian retorika dan penyampaian gagasan di tingkat global.</p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-4 border-t border-sky-100 dark:border-slate-800 flex items-center justify-between">
+                        <div class="flex gap-2 text-xs font-medium text-slate-500">
+                            <span>Pemuda Internasional</span>
+                        </div>
+                        <button onclick="openProjectModal('Pidato Competition - Pemuda Internasional (2026)', 'Kompetisi pidato bergengsi yang diselenggarakan oleh Pemuda Internasional. Mengasah kemampuan public speaking, penyusunan argumen terstruktur, serta kepercayaan diri dalam menyuarakan isu-isu kepemudaan.', 'Public Speaking, Retorika, Pemuda Internasional')" class="text-sm font-semibold text-sky-600 dark:text-sky-400 hover:underline flex items-center gap-1">
+                            Detail <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Item 3: Lomba Puisi Nasional -->
+                <article data-category="lomba" class="project-card group rounded-2xl bg-sky-50/40 dark:bg-slate-900 border border-sky-100 dark:border-slate-800 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="relative overflow-hidden aspect-video bg-sky-100 dark:bg-slate-800">
+                            <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80" 
+                                 onerror="this.src='https://placehold.co/800x450/0ea5e9/ffffff?text=Lomba+Puisi+Nasional'"
+                                 alt="Lomba Puisi Nasional" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <span class="absolute top-3 left-3 px-3 py-1 rounded-lg text-xs font-semibold bg-slate-900/75 text-white backdrop-blur-sm">Sastra • 2026</span>
+                        </div>
+                        <div class="p-6 pb-4">
+                            <h3 class="text-xl font-bold text-slate-900 dark:text-white group-hover:text-sky-600 dark:group-hover:text-sky-400 transition">Lomba Puisi Nasional</h3>
+                            <p class="mt-2 text-sm text-slate-600 dark:text-slate-400 line-clamp-3">Dua karya puisi berjudul <em>"Diantara Sisa Rasa"</em> dan <em>"Bumi dalam Krisis, Suara dalam Aksi"</em> yang mengangkat refleksi perasaan dan kepedulian lingkungan.</p>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-4 border-t border-sky-100 dark:border-slate-800 flex items-center justify-between">
+                        <div class="flex gap-2 text-xs font-medium text-slate-500">
+                            <span>2 Karya Puisi</span>
+                        </div>
+                        <button onclick="openPoemModal()" class="text-sm font-semibold text-sky-600 dark:text-sky-400 hover:underline flex items-center gap-1">
+                            Baca Puisi <i data-lucide="book-open" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="kontak" class="py-20 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-gradient-to-br from-sky-400 via-sky-500 to-blue-500 rounded-3xl p-8 sm:p-12 text-white shadow-2xl shadow-sky-500/20 relative overflow-hidden">
+            <div class="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold">Mari Terhubung!</h2>
+                    <p class="mt-3 text-sky-50 text-sm leading-relaxed">
+                        Terima kasih sudah berkunjung ke portofolio Nisa. Jika ingin berdiskusi seputar kuliah, bisnis, karya sastra, atau peluang kerja, silakan hubungi langsung melalui WhatsApp atau Email di bawah ini!
+                    </p>
+                    <div class="mt-6 space-y-3 text-sm">
+                        <a href="https://wa.me/6282231567116" target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 p-2.5 rounded-xl bg-white/15 hover:bg-white/25 transition w-fit pr-4">
+                            <i data-lucide="message-circle" class="w-5 h-5 text-white"></i>
+                            <span class="font-medium">WhatsApp: 0822-3156-7116</span>
+                        </a>
+                        <a href="mailto:nisa47565@gmail.com" class="flex items-center gap-3 p-2.5 rounded-xl bg-white/15 hover:bg-white/25 transition w-fit pr-4">
+                            <i data-lucide="mail" class="w-5 h-5 text-white"></i>
+                            <span class="font-medium">nisa47565@gmail.com</span>
+                        </a>
+                        <div class="flex items-center gap-3 px-2.5 pt-1 text-sky-100">
+                            <i data-lucide="graduation-cap" class="w-5 h-5 text-sky-100"></i>
+                            <span>Universitas Komputama • Sistem Informasi</span>
+                        </div>
+                    </div>
+                    <!-- Social Icons -->
+                    <div class="mt-6 flex items-center gap-4 text-sky-100">
+                        <a href="https://wa.me/6282231567116" target="_blank" aria-label="WhatsApp" class="hover:text-white transition"><i data-lucide="phone" class="w-5 h-5"></i></a>
+                        <a href="mailto:nisa47565@gmail.com" aria-label="Email" class="hover:text-white transition"><i data-lucide="mail" class="w-5 h-5"></i></a>
+                        <a href="#" aria-label="Instagram" class="hover:text-white transition"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                    </div>
+                </div>
+
+                <form id="contact-form" class="space-y-4 bg-white/15 backdrop-blur-md p-6 rounded-2xl border border-white/25">
+                    <div>
+                        <label class="block text-xs font-medium text-sky-50 mb-1">Nama Lengkap</label>
+                        <input type="text" required placeholder="Nama Anda" class="w-full px-4 py-2.5 rounded-xl bg-white/95 text-slate-900 placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-white">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-medium text-sky-50 mb-1">Alamat Email</label>
+                        <input type="email" required placeholder="email@contoh.com" class="w-full px-4 py-2.5 rounded-xl bg-white/95 text-slate-900 placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-white">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-medium text-sky-50 mb-1">Pesan untuk Nisa</label>
+                        <textarea rows="3" required placeholder="Halo Nisa, salam kenal..." class="w-full px-4 py-2.5 rounded-xl bg-white/95 text-slate-900 placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-white"></textarea>
+                    </div>
+                    <button type="submit" class="w-full py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-semibold text-sm transition shadow-lg">
+                        Kirim Pesan
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 text-center text-sm text-slate-500 dark:text-slate-400 border-t border-sky-100 dark:border-slate-800">
+        <p>&copy; 2026 Khairunnisa Febrianty (Nisa). Mahasiswi Sistem Informasi Universitas Komputama.</p>
+    </footer>
+
+    <!-- Modal Detail Proyek -->
+    <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/60 backdrop-blur-sm p-4">
+        <div class="bg-white dark:bg-slate-900 rounded-2xl max-w-2xl w-full p-6 border border-sky-100 dark:border-slate-800 shadow-2xl max-h-[85vh] flex flex-col">
+            <div class="flex justify-between items-start mb-4 shrink-0">
+                <h3 id="modal-title" class="text-xl font-bold text-slate-900 dark:text-white">Judul Karya</h3>
+                <button onclick="closeProjectModal()" class="p-1.5 rounded-lg hover:bg-sky-50 dark:hover:bg-slate-800 text-slate-500">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+            <div id="modal-desc" class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-4 overflow-y-auto pr-2"></div>
+            <div class="p-3.5 rounded-xl bg-sky-50/70 dark:bg-slate-800/70 mb-5 shrink-0">
+                <p class="text-xs text-slate-500 dark:text-slate-400">Kategori / Fokus:</p>
+                <p id="modal-tech" class="text-sm font-semibold text-sky-600 dark:text-sky-400 mt-0.5"></p>
+            </div>
+            <div class="flex justify-end shrink-0">
+                <button onclick="closeProjectModal()" class="px-5 py-2.5 rounded-xl bg-sky-500 hover:bg-sky-600 text-white text-sm font-semibold transition">
+                    Tutup
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Toast Notification -->
+    <div id="toast" class="fixed bottom-5 right-5 z-50 hidden items-center gap-3 bg-slate-900 dark:bg-white text-white dark:text-slate-900 px-5 py-3.5 rounded-2xl shadow-xl border border-slate-700 dark:border-sky-100">
+        <i data-lucide="check-circle-2" class="w-5 h-5 text-sky-400"></i>
+        <span class="text-sm font-medium">Pesan Anda berhasil terkirim ke Nisa!</span>
+    </div>
+
+    <script>
+        lucide.createIcons();
+
+        // Dark Mode Toggle
+        const themeToggle = document.getElementById('theme-toggle');
+        const htmlEl = document.documentElement;
+        if (localStorage.getItem('theme') === 'dark') {
+            htmlEl.classList.add('dark');
+        }
+        themeToggle.addEventListener('click', () => {
+            htmlEl.classList.toggle('dark');
+            localStorage.setItem('theme', htmlEl.classList.contains('dark') ? 'dark' : 'light');
+        });
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Filter Karya & Perlombaan
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const projectCards = document.querySelectorAll('.project-card');
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => {
+                    b.classList.remove('active', 'bg-sky-500', 'text-white');
+                    b.classList.add('bg-sky-50', 'text-slate-700', 'dark:bg-slate-800', 'dark:text-slate-300');
+                });
+                btn.classList.add('active', 'bg-sky-500', 'text-white');
+                btn.classList.remove('bg-sky-50', 'text-slate-700', 'dark:bg-slate-800', 'dark:text-slate-300');
+
+                const filter = btn.getAttribute('data-filter');
+                projectCards.forEach(card => {
+                    if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                        card.style.display = 'flex';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Modal Proyek & Karya
+        const modal = document.getElementById('project-modal');
+        function openProjectModal(title, desc, tech) {
+            document.getElementById('modal-title').textContent = title;
+            document.getElementById('modal-desc').textContent = desc;
+            document.getElementById('modal-tech').textContent = tech;
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function openPoemModal() {
+            document.getElementById('modal-title').textContent = 'Karya Lomba Puisi Nasional (2026)';
+            document.getElementById('modal-desc').innerHTML = `
+                <div class="space-y-6">
+                    <div class="p-5 rounded-xl bg-sky-50/70 dark:bg-slate-800/50 border border-sky-100 dark:border-slate-700">
+                        <h4 class="font-bold text-base text-sky-700 dark:text-sky-400 mb-3">1. Diantara Sisa Rasa</h4>
+                        <div class="space-y-3 italic text-slate-700 dark:text-slate-300">
+                            <p>barangkali telah usai<br>
+                            meski jejaknya masih tertinggal<br>
+                            kini kutemui cerita yang berbeda,<br>
+                            dengan beragam rasa yang lebih bahagia</p>
+
+                            <p>namun, rupanya kita serupa<br>
+                            masih ada jejak yang belum rela di lepaskan<br>
+                            sebab menerima tak selalu berarti melupakan,<br>
+                            terkadang hanya belajar tersenyum di antara sisa rasa</p>
+
+                            <p>mungkin bahagia yang kini hadir,<br>
+                            hanya singgah sebagai penawar luka<br>
+                            selebihnya, biarkan waktu bercerita<br>
+                            kita lihat ke mana akhirnya membawa cerita</p>
+                        </div>
+                    </div>
+
+                    <div class="p-5 rounded-xl bg-sky-50/70 dark:bg-slate-800/50 border border-sky-100 dark:border-slate-700">
+                        <h4 class="font-bold text-base text-sky-700 dark:text-sky-400 mb-3">2. Bumi dalam Krisis, Suara dalam Aksi</h4>
+                        <div class="space-y-3 italic text-slate-700 dark:text-slate-300">
+                            <p>Bernaung di negeri yang katanya gemah ripah loh jinawi, kini hutan-hutan menangis dalam kobaran api Karhutla melahap hijau yang tersisa, deforestasi terus merenggut paru-paru dunia</p>
+
+                            <p>Udara yang dahulu bebas kita hirup, kini perlahan berubah menjadi ancaman<br>
+                            Langit tak lagi biru seperti dahulu, asap mengepung, menyisakan sesak kehidupan</p>
+
+                            <p>Bukan hanya manusia yang kehilangan ruang,<br>
+                            satwa-satwa terusir dari rumah tempat mereka pulang<br>
+                            Pohon-pohon tumbang tanpa sempat bersuara,<br>
+                            sementara bumi menanggung luka yang kian menganga</p>
+
+                            <p>Lantas, harus dengan cara apa kami bersuara?</p>
+
+                            <p>Kami berdiri dalam barisan aksi, menyampaikan keresahan melalui demonstrasi<br>
+                            Bukan sekali, bukan pula dua kali, empat kali suara kami mencoba menembus sunyi</p>
+
+                            <p>Namun, sampai kapan suara harus diteriakkan?<br>
+                            Sampai kapan keresahan harus turun ke jalan?<br>
+                            Haruskah bumi terus terluka<br>
+                            sebelum manusia benar-benar membuka mata?</p>
+
+                            <p>Sebab, kami tidak meminta bumi yang baru.<br>
+                            Kami tidak menuntut langit tanpa mendung<br>
+                            Kami hanya ingin hutan tetap menjadi rumah, dan bumi tetap layak untuk generasi yang akan datang</p>
+
+                            <p>Karena bumi bukan sekadar tempat kita berpijak, ia adalah titipan yang harus kita jaga</p>
+                        </div>
+                    </div>
+                </div>
+            `;
+            document.getElementById('modal-tech').textContent = 'Sastra Indonesia, Lomba Puisi Nasional 2026';
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeProjectModal() {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) closeProjectModal();
+        });
+
+        // Contact Form Notification
+        const contactForm = document.getElementById('contact-form');
+        const toast = document.getElementById('toast');
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            contactForm.reset();
+            toast.classList.remove('hidden');
+            toast.classList.add('flex');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+                toast.classList.remove('flex');
+            }, 4000);
+        });
+    </script>
+</body>
+</html>
